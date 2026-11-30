@@ -1,6 +1,6 @@
 # HackerRank Solutions
 
-> 📊 **Stats:** 602 solved | 68% acceptance rate
+> 📊 **Stats:** 603 solved | 68% acceptance rate
 
 Daily practice solutions in Python.
 
@@ -15,6 +15,6 @@ Daily practice solutions in Python.
 | Difficulty | Solved |
 |------------|--------|
 | 🟢 Easy | 81 |
-| 🟡 Medium | 79 |
+| 🟡 Medium | 80 |
 | 🔴 Hard | 0 |
-| **Total** | **160** |
+| **Total** | **161** |
